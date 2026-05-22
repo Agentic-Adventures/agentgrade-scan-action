@@ -1,0 +1,28 @@
+name: 'AgentGrade Scan'
+description: 'Scan URLs for AI agent readiness'
+author: 'AgentGrade'
+branding:
+  icon: 'check-circle'
+  color: 'green'
+inputs:
+  url:
+    description: 'URL to scan (e.g., your staging preview deploy).'
+    required: true
+  threshold:
+    description: 'Minimum score (0-100) required for the job to pass. Default 0 = never fail the build.'
+    required: false
+    default: '0'
+  comment:
+    description: 'Post the result as a PR comment. Requires `permissions: pull-requests: write` in the workflow.'
+    required: false
+    default: 'true'
+outputs:
+  score:
+    description: 'Score from 0 to 100.'
+  grade:
+    description: 'Letter grade (A through F).'
+  report_url:
+    description: 'URL of the full AgentGrade report.'
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
