@@ -1,5 +1,7 @@
 # AgentGrade Scan
 
+[![AgentGrade score for agentgrade.com](https://agentgrade.com/api/badge?url=https://agentgrade.com)](https://agentgrade.com/s/agentgrade.com)
+
 GitHub Action that scans a URL with [AgentGrade](https://agentgrade.com) and reports its AI agent readiness score — covering MCP, llms.txt, x402, OpenAPI, content negotiation, and more.
 
 Free. No signup. No API key.
